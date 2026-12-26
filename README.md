@@ -6,9 +6,9 @@
 
 ## 怎么用
 
-1. 下载仓库里的 `index.html`（点右上角绿色 `Code` → `Download ZIP`，或直接点开 `index.html` 选 `Raw` / 下载）。
-2. 双击 `index.html`，用任意现代浏览器（Chrome / Edge 等）打开即可。
-3. 也可以直接访问在线版本（开启 GitHub Pages 后）：<https://kira-queen7.github.io/xuhuan-xinhe-helper/>
+1. 下载仓库里的 `VCircle_CoreBox_Helper_0.6.html`（点右上角绿色 `Code` → `Download ZIP`，或直接点开该文件选 `Raw` / 下载）。
+2. 双击 `VCircle_CoreBox_Helper_0.6.html`，用任意现代浏览器（Chrome / Edge 等）打开即可。
+3. 也可以直接访问在线版本：<https://kira-queen7.github.io/VCircle_CoreBox_Helper/VCircle_CoreBox_Helper_0.6.html>
 
 ## 主要功能
 
