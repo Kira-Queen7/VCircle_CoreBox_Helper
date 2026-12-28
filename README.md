@@ -1,3 +1,11 @@
+⚠️ 项目已停止维护 / Project Deprecated
+
+建议迁移到 UtsumiEr1c3/VCircle_optimizer
+https://github.com/UtsumiEr1c3/VCircle_optimizer
+此项目全方位优于我的产品，且增加了心得卡配置功能，强烈建议大家迁移过去使用。
+本项目不再新增功能和修复 bug，代码保留仅供学习和参考。如果你已经在使用本项目，欢迎按需迁移。
+
+
 # 虚环 · 芯盒辅助
 
 《虚环》游戏「芯盒」玩法的摆法计算与自动解锁辅助工具。
